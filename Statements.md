@@ -1,15 +1,10 @@
 # Statements
 
-Statements are the beginning letters in code, it defines a variety of things from if statements to loops.
+Statements are the beginning tokens in code blocks, they define a variety of things from if statements to loops to classes and more.
 
-# Variable Declaration
+# Flow Control
 
-```
-@<Name> = <Expression>    "Declares a variable"
-<Name> = <Expression>     "Updates a variable"
-```
-
-# If Statements
+## If Statements
 
 ```
 ? <Expression>    "If Statement"
@@ -20,7 +15,9 @@ Statements are the beginning letters in code, it defines a variety of things fro
     <Code Block>
 ```
 
-# Iteration Loop
+## Loops
+
+### Iterator Loop
 
 ```
 : <<Variable Names>> <Expression> {
@@ -29,13 +26,26 @@ Statements are the beginning letters in code, it defines a variety of things fro
 }
 ```
 
-# Repeat Loop
+### Repeat Loop
 
 ```
 ~ <<Variable Names>> <Amount|Expression> {
     "First variable is the current iteration number"
     "Second variable is the max iteration number"
 }
+```
+
+### While Loop
+
+```
+
+```
+
+# Variable Declaration
+
+```
+@<Name> = <Expression>    "Declares a variable"
+<Name> = <Expression>     "Updates a variable"
 ```
 
 # Function Declaration
