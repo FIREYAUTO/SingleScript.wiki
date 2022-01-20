@@ -4,7 +4,7 @@ Statements are the beginning tokens in code blocks, they define a variety of thi
 
 # Flow Control
 
-## If Statements
+### If Statement
 
 ```
 ? <Expression>    "If Statement"
@@ -38,7 +38,17 @@ Statements are the beginning tokens in code blocks, they define a variety of thi
 ### While Loop
 
 ```
+$ <Expression> {
+    
+}
+```
 
+### For Loop
+
+```
+| <Variable Name> = <Number> ; <Condition> ; <Increment Variable> {
+
+}
 ```
 
 # Variable Declaration
