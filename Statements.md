@@ -51,14 +51,25 @@ $ <Expression> {
 }
 ```
 
-# Variable Declaration
+## Statement Control
+
+### Return & Break
+
+```
+< <Expression>    "Returns the given expression in the function"
+>                 "Breaks the current loop"
+```
+***
+# Declarations
+
+### Variables
 
 ```
 @<Name> = <Expression>    "Declares a variable"
 <Name> = <Expression>     "Updates a variable"
 ```
 
-# Function Declaration
+## Functions
 
 ```
 # <Variable Name> (<Parameters>) 
@@ -68,9 +79,43 @@ $ <Expression> {
     <Code Block>
 ```
 
-# Return & Break
+## Classes
 
 ```
-< <Expression>    "Returns the given expression in the function"
->                 "Breaks the current loop"
+= <Variable Name> {
+    "constructor" = #(self){
+        
+    }
+    <...Properties>
+}
+```
+***
+# Variable Control
+
+### Delete
+
+```
+& <VariableName>    "This will delete the variable or an index in an object"
+```
+***
+# Imports & Exports
+
+## Import
+
+```
+* <Variable Name> <URL/File Path> {
+    
+} 
+```
+
+### Usage
+Using the import statement can be considerably annoying, which is why there is an import that allows you to import more than one module and run a function once all are finished loading. Importing is very important for libraries, as it allows you to create modular code which can be used by anyone using the language.
+
+Notes:
+* The code block after the URL in the import statement is only ran when the imported module finishes loading. This means that using this statement will result in the code block running asynchronously from the rest of the code, and everything after will **not** wait until the module loads. 
+* You can import modules from the **Imports** folder in this repository without putting the full URL; just put the name of the file without the extension.
+## Export
+
+```
+. <Variable Name | Constant> <Expression | Value>
 ```
