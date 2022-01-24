@@ -109,4 +109,9 @@ Conditional operators allow expressional checking for conditions and more.
 
 ### Logical Operators
 
-> Not done yet.
+Logical operators allow you to use logic on expressions.
+
+```
+<Expression> & <Expression>    "And operator will return expression one and expression two"
+<Expression> | <Expression>    "Or operator will return expression one or expression two"
+```
