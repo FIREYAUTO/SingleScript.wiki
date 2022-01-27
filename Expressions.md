@@ -13,7 +13,7 @@ Identifiers are basically just variable names, for example: `x` is an identifier
 
 ### Constants
 
-Constants are things like strings and numbers. Strings are declared by using the double quote token. `"You put your text inside them"`. Numbers on the other handle use an apostrophe. `'You put your number inside here'`
+Constants are things like strings and numbers. Strings are declared by using the double quote token. `"You put your text inside them"`. Numbers on the other hand use an apostrophe. `'You put your number inside here'`
 
 ### Parentheses
 
