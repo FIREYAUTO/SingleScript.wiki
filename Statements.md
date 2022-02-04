@@ -72,7 +72,7 @@ The break statement allows you to exit the current loop, halting its completion.
 # Declarations
 
 ### Variables
-Programming languages need a way to a value that a user defines. Declaring variables is as simple as using the `@` operator, then declaring a variable. If a variable is declared this way, it will become local to the current stack and will be inherited by all children stacks. If you declare a variable without the `@` operator, it will be created at the top stack, making it global for every stack inside the stack chain. Asynchronous functions may disregard this global variable inheritance if already running.
+Programming languages need a way to allow users to define variables. Declaring variables is as simple as using the `@` operator, then declaring a variable. If a variable is declared this way, it will become local to the current stack and will be inherited by all children stacks. If you declare a variable without the `@` operator, it will be created at the top stack, making it global for every stack inside the stack chain. Asynchronous functions may disregard this global variable inheritance if already running.
 
 ```
 @<Name> = <Expression>    "Declares a variable"
